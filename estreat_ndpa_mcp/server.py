@@ -404,3 +404,86 @@ def run_demo() -> int:
     print("  5. lookup_ndpa_rights_and_lawful_bases(erasure):", len(tool_lookup_rights_and_bases("erasure")["dataSubjectRightsPartIV"]), "match")
     print("ALL 5 MCP TOOLS VERIFIED HEALTHY.")
     return 0
+
+
+CORS_HEADERS = {
+    "Access-Control-Allow-Origin": "*",
+    "Access-Control-Allow-Methods": "POST, GET, DELETE, OPTIONS",
+    "Access-Control-Allow-Headers": "Content-Type, Accept, Mcp-Session-Id, MCP-Protocol-Version",
+}
+
+
+def lambda_handler(event: dict[str, Any], _context: Any = None) -> dict[str, Any]:
+    """AWS Lambda + API Gateway HTTP API (v2) / REST API (v1) Streamable HTTP MCP handler."""
+    method = (
+        event.get("httpMethod")
+        or event.get("requestContext", {}).get("http", {}).get("method")
+        or "GET"
+    ).upper()
+    path = event.get("rawPath") or event.get("path") or "/"
+
+    base_headers = {
+        "Content-Type": "application/json; charset=utf-8",
+        "Cache-Control": "no-store",
+        "X-Content-Type-Options": "nosniff",
+        **CORS_HEADERS,
+    }
+
+    if method == "OPTIONS":
+        return {"statusCode": 204, "headers": CORS_HEADERS, "body": ""}
+
+    if method == "DELETE":
+        return {"statusCode": 200, "headers": base_headers, "body": json.dumps({"ok": True})}
+
+    if method == "GET":
+        return {
+            "statusCode": 200,
+            "headers": base_headers,
+            "body": json.dumps({
+                "name": "ng.estreat/ndpa-reference",
+                "title": SERVER_TITLE,
+                "version": SERVER_VERSION,
+                "protocolVersion": PROTOCOL_VERSION,
+                "endpoint": "https://mcp.estreat.ng/mcp",
+                "website": "https://estreat.ng",
+                "tools": [t["name"] for t in TOOLS],
+                "status": "ok",
+                "path": path,
+            }),
+        }
+
+    if method != "POST":
+        return {"statusCode": 405, "headers": base_headers, "body": json.dumps({"error": "Method not allowed"})}
+
+    raw_body = event.get("body") or ""
+    if event.get("isBase64Encoded"):
+        import base64
+        raw_body = base64.b64decode(raw_body).decode("utf-8", errors="replace")
+    if len(raw_body.encode("utf-8")) > MAX_HTTP_BODY_BYTES:
+        return {"statusCode": 413, "headers": base_headers, "body": json.dumps({"error": "Payload too large"})}
+
+    try:
+        msg = json.loads(raw_body)
+    except Exception:
+        return {
+            "statusCode": 400,
+            "headers": base_headers,
+            "body": json.dumps({"jsonrpc": "2.0", "id": None, "error": {"code": -32700, "message": "Parse error"}}),
+        }
+
+    if isinstance(msg, list):
+        if not msg or len(msg) > MAX_RPC_BATCH_ITEMS:
+            return {
+                "statusCode": 400,
+                "headers": base_headers,
+                "body": json.dumps({"jsonrpc": "2.0", "id": None, "error": {"code": -32600, "message": "Invalid batch size"}}),
+            }
+        out = [r for item in msg if (r := handle_rpc_message(item)) is not None]
+        if not out:
+            return {"statusCode": 202, "headers": CORS_HEADERS, "body": ""}
+        return {"statusCode": 200, "headers": base_headers, "body": json.dumps(out)}
+
+    resp = handle_rpc_message(msg)
+    if resp is None:
+        return {"statusCode": 202, "headers": CORS_HEADERS, "body": ""}
+    return {"statusCode": 200, "headers": base_headers, "body": json.dumps(resp)}

@@ -12,7 +12,15 @@ A zero-dependency, read-only **Model Context Protocol (MCP)** server built by **
 | `check_car_filing_deadline` | Yes | Evaluates GAID 2025 Articles 10(7), 10(8), and 10(9) CAR filing deadlines and DPCO handoff dates |
 | `lookup_ndpa_rights_and_lawful_bases` | Yes | Looks up NDPA 2023 Section 25 lawful bases and Part IV (Sections 34 to 38) data subject rights |
 
-## Quick Start
+## Remote Streamable HTTP Endpoint (Zero Install)
+
+Connect any MCP client directly to the hosted read-only endpoint in AWS Africa (`af-south-1`):
+
+```text
+https://mcp.estreat.ng/mcp
+```
+
+## Quick Start (Local stdio)
 
 ```bash
 pip install git+https://github.com/NijTeck/estreat-ndpa-mcp.git

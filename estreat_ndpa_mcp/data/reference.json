@@ -1,0 +1,109 @@
+{
+  "framework": "Nigeria Data Protection Act (NDPA) 2023 & NDPC General Application and Implementation Directive (GAID) 2025",
+  "regulator": "Nigeria Data Protection Commission (NDPC)",
+  "publisher": {
+    "name": "Estreat Limited",
+    "location": "Lagos, Nigeria",
+    "website": "https://estreat.ng/",
+    "disclaimer": "Estreat Limited is a software company, not a licensed Data Protection Compliance Organisation (DPCO) or law firm. Always confirm filing obligations and statutory notices with a licensed DPCO or qualified Nigerian legal counsel."
+  },
+  "keyDates": {
+    "ndpaAssentDate": "2023-06-12",
+    "annualCarDeadline": "March 31 (GAID 2025 Article 10(7) for UHL and EHL entities established before 12 June 2023)",
+    "newEntityFirstCarWindow": "15 months from establishment (GAID 2025 Article 10(8) for entities established after 12 June 2023), followed by annual filing",
+    "lateFilingPenalty": "50% of the stipulated CAR filing fee in addition to the filing fee (GAID 2025 Article 10(9))",
+    "breachNotificationWindowHours": 72,
+    "breachTimezone": "Africa/Lagos (WAT, UTC+01:00)"
+  },
+  "lawfulBasesSection25": [
+    {
+      "id": "consent",
+      "name": "Consent",
+      "summary": "Freely given, specific, informed, and unambiguous consent by the data subject for specified purposes, withdrawable at any time."
+    },
+    {
+      "id": "contract",
+      "name": "Contract Performance",
+      "summary": "Necessary for the performance of a contract to which the data subject is a party, or pre-contractual steps at their request."
+    },
+    {
+      "id": "legal_obligation",
+      "name": "Legal Obligation",
+      "summary": "Necessary for compliance with a legal obligation to which the data controller or processor is subject under Nigerian law."
+    },
+    {
+      "id": "vital_interests",
+      "name": "Vital Interests",
+      "summary": "Necessary to protect the vital interests of the data subject or another natural person."
+    },
+    {
+      "id": "public_interest",
+      "name": "Public Interest / Official Authority",
+      "summary": "Necessary for the performance of a task carried out in the public interest or in the exercise of official public mandate."
+    },
+    {
+      "id": "legitimate_interests",
+      "name": "Legitimate Interests",
+      "summary": "Necessary for legitimate interests pursued by the controller or a third party, balanced against fundamental rights and freedoms of the data subject (not available where overridden by data subject rights)."
+    }
+  ],
+  "dataSubjectRightsPartIV": [
+    {
+      "id": "access",
+      "section": "NDPA s.34",
+      "name": "Right of Access",
+      "summary": "Confirm whether personal data is processed and obtain a copy along with processing purposes, categories, recipients, retention, and safeguards."
+    },
+    {
+      "id": "rectification",
+      "section": "NDPA s.34",
+      "name": "Right to Rectification",
+      "summary": "Request correction of inaccurate or incomplete personal data without undue delay."
+    },
+    {
+      "id": "erasure",
+      "section": "NDPA s.34",
+      "name": "Right to Erasure",
+      "summary": "Request deletion where data is no longer necessary, consent is withdrawn, or processing is unlawful, subject to statutory retention obligations."
+    },
+    {
+      "id": "restriction",
+      "section": "NDPA s.34",
+      "name": "Right to Restriction",
+      "summary": "Restrict processing while accuracy is contested, processing is unlawful, or objection is under review."
+    },
+    {
+      "id": "consent_withdrawal",
+      "section": "NDPA s.35",
+      "name": "Right to Withdraw Consent",
+      "summary": "Withdraw consent at any time as easily as it was given, without affecting prior lawful processing."
+    },
+    {
+      "id": "objection",
+      "section": "NDPA s.36",
+      "name": "Right to Object",
+      "summary": "Object to processing based on legitimate interests, public interest, or direct marketing (absolute right to stop direct marketing)."
+    },
+    {
+      "id": "automated_decisions",
+      "section": "NDPA s.37",
+      "name": "Rights Related to Automated Decision-Making",
+      "summary": "Right not to be subject to a decision based solely on automated processing producing legal or similarly significant effects without appropriate safeguards."
+    },
+    {
+      "id": "portability",
+      "section": "NDPA s.38",
+      "name": "Right to Data Portability",
+      "summary": "Receive personal data in a structured, commonly used, machine-readable format and transmit it to another controller where technically feasible."
+    }
+  ],
+  "resources": {
+    "homepage": "https://estreat.ng/",
+    "readinessCheck": "https://estreat.ng/readiness/",
+    "breachClockTool": "https://estreat.ng/tools/breach-clock/",
+    "carChecklist2027": "https://estreat.ng/guides/ndpc-car-checklist-2027/",
+    "buyerGuide": "https://estreat.ng/guides/ndpa-compliance-software-nigeria/",
+    "dpcoPortal": "https://estreat.ng/dpco/",
+    "carpath": "https://estreat.ng/carpath/"
+  }
+}

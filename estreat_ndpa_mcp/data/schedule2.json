@@ -1,0 +1,125 @@
+[
+  {
+    "id": "scope",
+    "part": "Part 0: Scope and Designation",
+    "title": "NDPC Registration and DCPMI Tier Confirmation",
+    "statutoryReference": "NDPA 2023 s.44; GAID 2025 Art. 8-10",
+    "items": [
+      "Confirm whether the organisation is designated as an Ultra-High Level (UHL), Extra-High Level (EHL), or Ordinary-High Level (OHL) Data Controller or Processor of Major Importance (DCPMI).",
+      "Keep the NDPC registration certificate on file with accurate legal entity name, registered address, and contact details.",
+      "Confirm annual filing route: UHL and EHL entities file an annual Compliance Audit Return (CAR) via a licensed DPCO; OHL entities renew registration annually.",
+      "Verify filing deadline: entities established before 12 June 2023 file annually on or before 31 March (GAID Art. 10(7)); entities established after 12 June 2023 have up to 15 months for their first CAR (GAID Art. 10(8))."
+    ],
+    "estreatGuideUrl": "https://estreat.ng/guides/data-controller-of-major-importance/"
+  },
+  {
+    "id": "governance",
+    "part": "Part 1: Governance and Accountability",
+    "title": "DPO Appointment, Policies, and Staff Training",
+    "statutoryReference": "NDPA 2023 s.24, s.27, s.32; GAID 2025 Art. 11-14, Art. 27",
+    "items": [
+      "Record Data Protection Officer (DPO) appointment (internal or outsourced), authority, independence, reporting line, and published contact details.",
+      "Retain dated executive sign-off for external privacy notices, internal data protection policy, retention schedule, and incident response procedure.",
+      "Maintain dated evidence of staff data protection awareness and role-based training completed in the past 12 months (dates, curriculum, attendance logs).",
+      "Keep copies of periodic DPO compliance reports delivered to management or the board."
+    ],
+    "estreatGuideUrl": "https://estreat.ng/guides/gaid-2025-explained/"
+  },
+  {
+    "id": "ropa",
+    "part": "Part 2: Processing Records",
+    "title": "Record of Processing Activities (RoPA) and Lawful Bases",
+    "statutoryReference": "NDPA 2023 s.25-26, s.30; GAID 2025 Schedule 2",
+    "items": [
+      "Maintain a current RoPA covering HR, customer onboarding/KYC, finance, marketing, CCTV, support, and core software databases.",
+      "Document purpose of processing, categories of data subjects and personal data, lawful basis under NDPA s.25, retention periods, and security safeguards for each activity.",
+      "Preserve verifiable consent records (timestamp, wording shown, withdrawal path) where consent is relied upon."
+    ],
+    "estreatGuideUrl": "https://estreat.ng/guides/ropa-nigeria/"
+  },
+  {
+    "id": "processors",
+    "part": "Part 3: Third-Party Processors",
+    "title": "Vendor Register and Data Processing Agreements (DPAs)",
+    "statutoryReference": "NDPA 2023 s.29",
+    "items": [
+      "Maintain a register of every third-party processor handling personal data (cloud hosting, payroll, payment gateways, KYC vendors, CRM, analytics, outsourced call centres).",
+      "Keep signed Data Processing Agreements (DPAs) documenting processing instructions, confidentiality, security safeguards, sub-processor controls, breach notice duties, and deletion/return terms.",
+      "Record vendor due diligence and periodic security reviews."
+    ],
+    "estreatGuideUrl": "https://estreat.ng/guides/data-processing-agreement-nigeria/"
+  },
+  {
+    "id": "transfers",
+    "part": "Part 4: Cross-Border Data Transfers",
+    "title": "International Transfer Inventory and Safeguards",
+    "statutoryReference": "NDPA 2023 s.41-43; GAID 2025",
+    "items": [
+      "List every cross-border flow of Nigerian personal data, naming destination countries and cloud regions.",
+      "Document the lawful transfer mechanism (adequacy decision, Standard Contractual Clauses, Binding Corporate Rules, approved code of conduct, or NDPA s.43 derogation).",
+      "Retain transfer risk assessments where data leaves Nigeria."
+    ],
+    "estreatGuideUrl": "https://estreat.ng/guides/cross-border-data-transfers-nigeria/"
+  },
+  {
+    "id": "rights",
+    "part": "Part 5: Data Subject Rights (DSAR)",
+    "title": "Rights Request Register and Response Timelines",
+    "statutoryReference": "NDPA 2023 Part IV (s.34-38)",
+    "items": [
+      "Maintain a central log of all Data Subject Access, Rectification, Erasure, Restriction, Objection, Portability, and Consent Withdrawal requests.",
+      "Track intake date, identity verification steps, response date, outcome, and escalation path to demonstrate timely handling without undue delay.",
+      "Publish clear privacy contact channels so data subjects can exercise rights easily."
+    ],
+    "estreatGuideUrl": "https://estreat.ng/guides/dsar-response-nigeria/"
+  },
+  {
+    "id": "dpia",
+    "part": "Part 6: High-Risk Processing",
+    "title": "Data Protection Impact Assessments (DPIAs)",
+    "statutoryReference": "NDPA 2023 s.28",
+    "items": [
+      "Screen new systems, biometric/KYC flows, automated profiling, large-scale sensitive data processing, and major vendor migrations for DPIA triggers before launch.",
+      "Record necessity and proportionality analysis, risk scoring, concrete technical/organisational mitigations, DPO review notes, and residual risk sign-off.",
+      "Consult the NDPC prior to processing where residual high risk cannot be mitigated."
+    ],
+    "estreatGuideUrl": "https://estreat.ng/guides/ndpa-dpia-nigeria/"
+  },
+  {
+    "id": "breach",
+    "part": "Part 7: Personal Data Breaches",
+    "title": "Incident Register and 72-Hour NDPC Notification Readiness",
+    "statutoryReference": "NDPA 2023 s.40",
+    "items": [
+      "Maintain a complete personal data breach register covering both notifiable incidents and assessed non-notifiable near misses.",
+      "Track exact awareness timestamp in West Africa Time (WAT, UTC+1) to enforce the 72-hour NDPC notification window under NDPA s.40.",
+      "Document containment steps, risk-to-rights assessment, NDPC phased notifications and receipts, and high-risk data subject notifications.",
+      "Test the breach escalation workflow at least annually."
+    ],
+    "estreatGuideUrl": "https://estreat.ng/tools/breach-clock/"
+  },
+  {
+    "id": "security",
+    "part": "Part 8: Security Safeguards",
+    "title": "Technical and Organisational Security Evidence",
+    "statutoryReference": "NDPA 2023 s.39; GAID 2025 Schedule 2",
+    "items": [
+      "Keep dated evidence of access control (RBAC, MFA, least privilege, joiner/mover/leaver revocations).",
+      "Maintain encryption standards (TLS in transit, encryption at rest for personal data stores and backups) and backup restoration test logs.",
+      "Retain vulnerability scanning, patch management, logging/monitoring, and penetration testing evidence aligned to organisation size and risk."
+    ],
+    "estreatGuideUrl": "https://estreat.ng/guides/ndpc-car-checklist-2027/"
+  },
+  {
+    "id": "dpco",
+    "part": "Part 9: Licensed DPCO Review and Filing",
+    "title": "Audit Evidence Pack Handoff and Return Submission",
+    "statutoryReference": "NDPA 2023 s.6(d), s.33; GAID 2025 Art. 10 & Schedule 2",
+    "items": [
+      "Assemble a structured Schedule 2 evidence index and draft answers 4 to 6 weeks before 31 March (target mid-February handoff).",
+      "Engage a licensed Data Protection Compliance Organisation (DPCO) listed on the official NDPC repository to conduct the independent audit and file the CAR.",
+      "Track remediation items raised during DPCO audit review, preserve final filing confirmation receipts, and avoid the 50% late-filing administrative penalty under GAID Art. 10(9)."
+    ],
+    "estreatGuideUrl": "https://estreat.ng/dpco/"
+  }
+]

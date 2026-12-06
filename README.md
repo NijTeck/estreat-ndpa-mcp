@@ -1,0 +1,52 @@
+# Estreat NDPA 2023 and GAID 2025 Reference MCP Server
+
+A zero-dependency, read-only **Model Context Protocol (MCP)** server built by **[Estreat Limited](https://estreat.ng/)** (Lagos, Nigeria) that equips AI assistants (Claude, Cursor, VS Code Copilot, Windsurf, Cline, and ChatGPT MCP clients) with structured statutory references for the **Nigeria Data Protection Act (NDPA) 2023** and the **NDPC General Application and Implementation Directive (GAID) 2025**.
+
+## MCP Tools
+
+| Tool | Read-Only | Purpose |
+| --- | --- | --- |
+| `get_ndpa_gaid_overview` | Yes | Returns NDPA 2023 and GAID 2025 overview, DCPMI tiers, key deadlines, and licensed DPCO boundaries |
+| `calculate_ndpa_breach_deadline` | Yes | Computes the exact 72-hour NDPA Section 40 breach notification deadline in West Africa Time (WAT, UTC+1) |
+| `get_gaid_schedule2_checklist` | Yes | Returns structured GAID 2025 Schedule 2 Compliance Audit Return (CAR) preparation domains and evidence expectations |
+| `check_car_filing_deadline` | Yes | Evaluates GAID 2025 Articles 10(7), 10(8), and 10(9) CAR filing deadlines and DPCO handoff dates |
+| `lookup_ndpa_rights_and_lawful_bases` | Yes | Looks up NDPA 2023 Section 25 lawful bases and Part IV (Sections 34 to 38) data subject rights |
+
+## Quick Start
+
+```bash
+pip install git+https://github.com/NijTeck/estreat-ndpa-mcp.git
+estreat-ndpa-mcp --demo
+```
+
+Run in `stdio` mode (default for Claude Desktop, Cursor, VS Code, Cline):
+
+```bash
+estreat-ndpa-mcp
+```
+
+Run in Streamable HTTP mode locally:
+
+```bash
+estreat-ndpa-mcp --http --host 127.0.0.1 --port 8765
+```
+
+See [`llms-install.md`](./llms-install.md) for client JSON snippets and hardened non-root Docker instructions.
+
+## Free Nigerian Compliance Tools from Estreat
+
+- [Estreat Platform](https://estreat.ng/) (NDPA 2023 and GAID 2025 compliance workspace)
+- [5-Question NDPA Readiness Check](https://estreat.ng/readiness/)
+- [72-Hour NDPA Breach Notification Calculator](https://estreat.ng/tools/breach-clock/)
+- [2027 NDPC Compliance Audit Return Checklist](https://estreat.ng/guides/ndpc-car-checklist-2027/)
+- [Estreat for Licensed DPCOs](https://estreat.ng/dpco/)
+
+## Security and Regulatory Notice
+
+- **Zero external dependencies:** Python 3.10+ standard library only; no outbound network calls; no secrets required.
+- **Read-only tools:** All tools declare `readOnlyHint: true`, `destructiveHint: false`, `idempotentHint: true`, and `openWorldHint: false`.
+- **Regulatory boundary:** Estreat Limited is a software company in Lagos, Nigeria, not a licensed Data Protection Compliance Organisation (DPCO) or law firm. Confirm filing eligibility and statutory notices with a licensed DPCO.
+
+## License
+
+MIT License. Copyright (c) 2026 Estreat Limited.

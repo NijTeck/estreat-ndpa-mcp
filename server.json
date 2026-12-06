@@ -1,0 +1,28 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.NijTeck/estreat-ndpa-mcp",
+  "title": "Estreat NDPA 2023 and GAID 2025 Reference",
+  "description": "Read-only MCP server for Nigeria Data Protection Act (NDPA) 2023 and GAID 2025 Schedule 2 Compliance Audit Return checklists, 72-hour WAT breach windows, and data subject rights.",
+  "version": "1.0.0",
+  "websiteUrl": "https://estreat.ng",
+  "icons": [
+    {
+      "src": "https://estreat.ng/brand/icon/png/estreat-tile-180.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "180x180"
+      ]
+    },
+    {
+      "src": "https://estreat.ng/brand/icon/estreat-icon-tile.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": [
+        "any"
+      ]
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/NijTeck/estreat-ndpa-mcp",
+    "source": "github"
+  }
+}

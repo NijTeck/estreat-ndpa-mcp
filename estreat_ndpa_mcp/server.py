@@ -36,6 +36,7 @@ READ_ONLY_ANNOTATIONS = {
 TOOLS = [
     {
         "name": "get_ndpa_gaid_overview",
+        "title": "Get NDPA 2023 and GAID 2025 Overview",
         "description": "Return a concise statutory overview of Nigeria's NDPA 2023, GAID 2025, DCPMI tiers, key deadlines, and Estreat's role alongside licensed DPCOs.",
         "annotations": READ_ONLY_ANNOTATIONS,
         "inputSchema": {
@@ -46,6 +47,7 @@ TOOLS = [
     },
     {
         "name": "calculate_ndpa_breach_deadline",
+        "title": "Calculate 72-Hour NDPA Breach Deadline (WAT)",
         "description": "Calculate the 72-hour NDPC personal data breach notification deadline under NDPA 2023 Section 40 in West Africa Time (WAT, UTC+1).",
         "annotations": READ_ONLY_ANNOTATIONS,
         "inputSchema": {
@@ -60,6 +62,7 @@ TOOLS = [
     },
     {
         "name": "get_gaid_schedule2_checklist",
+        "title": "Get GAID 2025 Schedule 2 CAR Checklist",
         "description": "Return structured GAID 2025 Schedule 2 Compliance Audit Return (CAR) preparation domains, controls, and evidence expectations. Optionally filter by domain id.",
         "annotations": READ_ONLY_ANNOTATIONS,
         "inputSchema": {
@@ -75,6 +78,7 @@ TOOLS = [
     },
     {
         "name": "check_car_filing_deadline",
+        "title": "Check NDPC CAR Filing Deadline",
         "description": "Determine NDPC Compliance Audit Return (CAR) filing rules under GAID 2025 Articles 10(7), 10(8), and 10(9) from an entity's incorporation date and DCPMI tier (UHL, EHL, OHL).",
         "annotations": READ_ONLY_ANNOTATIONS,
         "inputSchema": {
@@ -89,6 +93,7 @@ TOOLS = [
     },
     {
         "name": "lookup_ndpa_rights_and_lawful_bases",
+        "title": "Lookup NDPA Rights and Lawful Bases",
         "description": "Return NDPA 2023 Section 25 lawful bases for processing and Part IV (Sections 34 to 38) data subject rights, optionally filtered by keyword.",
         "annotations": READ_ONLY_ANNOTATIONS,
         "inputSchema": {

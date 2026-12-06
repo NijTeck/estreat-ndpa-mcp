@@ -1,6 +1,6 @@
 # Estreat NDPA 2023 and GAID 2025 Reference MCP Server
 
-A zero-dependency, read-only **Model Context Protocol (MCP)** server built by **[Estreat Limited](https://estreat.ng/)** (Lagos, Nigeria) that equips AI assistants (Claude, Cursor, VS Code Copilot, Windsurf, Cline, and ChatGPT MCP clients) with structured statutory references for the **Nigeria Data Protection Act (NDPA) 2023** and the **NDPC General Application and Implementation Directive (GAID) 2025**.
+A zero-dependency, read-only **Model Context Protocol (MCP)** server built by **[Estreat Solutions Limited](https://estreat.ng/)** (Lagos, Nigeria) that equips AI assistants (Claude, Cursor, VS Code Copilot, Windsurf, Cline, and ChatGPT MCP clients) with structured statutory references for the **Nigeria Data Protection Act (NDPA) 2023** and the **NDPC General Application and Implementation Directive (GAID) 2025**.
 
 ## MCP Tools
 
@@ -53,8 +53,8 @@ See [`llms-install.md`](./llms-install.md) for client JSON snippets and hardened
 
 - **Zero external dependencies:** Python 3.10+ standard library only; no outbound network calls; no secrets required.
 - **Read-only tools:** All tools declare `readOnlyHint: true`, `destructiveHint: false`, `idempotentHint: true`, and `openWorldHint: false`.
-- **Regulatory boundary:** Estreat Limited is a software company in Lagos, Nigeria, not a licensed Data Protection Compliance Organisation (DPCO) or law firm. Confirm filing eligibility and statutory notices with a licensed DPCO.
+- **Regulatory boundary:** Estreat Solutions Limited is a software company in Lagos, Nigeria, not a licensed Data Protection Compliance Organisation (DPCO) or law firm. Confirm filing eligibility and statutory notices with a licensed DPCO.
 
 ## License
 
-MIT License. Copyright (c) 2026 Estreat Limited.
+MIT License. Copyright (c) 2026 Estreat Solutions Limited.

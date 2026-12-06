@@ -1,0 +1,24 @@
+{
+  "name": "estreat-ndpa-reference",
+  "displayName": "Estreat NDPA 2023 & GAID 2025 Reference",
+  "description": "Read-only Model Context Protocol (MCP) tools for Nigeria Data Protection Act (NDPA) 2023 and GAID 2025 compliance: 72-hour WAT breach notification calculator, Schedule 2 Compliance Audit Return (CAR) checklist, CAR filing deadline checker, and statutory lawful bases lookup.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Estreat Solutions Limited",
+    "url": "https://estreat.ng"
+  },
+  "homepage": "https://estreat.ng",
+  "repository": "https://github.com/NijTeck/estreat-ndpa-mcp",
+  "license": "MIT",
+  "keywords": [
+    "ndpa",
+    "gaid-2025",
+    "nigeria",
+    "data-protection",
+    "privacy",
+    "compliance",
+    "mcp"
+  ],
+  "logo": "assets/logo.svg",
+  "mcpServers": "./.mcp.json"
+}

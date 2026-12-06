@@ -9,7 +9,7 @@ description = "Read-only Model Context Protocol (MCP) server for Nigeria Data Pr
 readme = "README.md"
 requires-python = ">=3.10"
 license = { text = "MIT" }
-authors = [{ name = "Estreat Limited", email = "hello@estreat.ng" }]
+authors = [{ name = "Estreat Solutions Limited", email = "hello@estreat.ng" }]
 keywords = ["mcp", "ndpa", "ndpc", "gaid-2025", "nigeria", "data-protection", "privacy", "compliance", "grc", "dpco"]
 classifiers = [
   "Development Status :: 5 - Production/Stable",

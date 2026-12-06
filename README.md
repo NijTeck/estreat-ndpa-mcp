@@ -49,6 +49,20 @@ See [`llms-install.md`](./llms-install.md) for client JSON snippets and hardened
 - [2027 NDPC Compliance Audit Return Checklist](https://estreat.ng/guides/ndpc-car-checklist-2027/)
 - [Estreat for Licensed DPCOs](https://estreat.ng/dpco/)
 
+## Official Estreat Channels
+
+- Website: [estreat.ng](https://estreat.ng/)
+- YouTube: [youtube.com/@EstreatNG](https://www.youtube.com/@EstreatNG)
+- LinkedIn: [linkedin.com/company/estreat](https://www.linkedin.com/company/estreat/)
+- X: [x.com/estreatng](https://x.com/estreatng)
+- Substack: [estreatng.substack.com](https://estreatng.substack.com/)
+- DEV Community: [dev.to/estreat](https://dev.to/estreat)
+- Hugging Face Dataset: [estreatng/nigeria-ndpa-2023-gaid-2025](https://huggingface.co/datasets/estreatng/nigeria-ndpa-2023-gaid-2025)
+- Crunchbase: [crunchbase.com/organization/estreat](https://www.crunchbase.com/organization/estreat)
+- Crozdesk: [crozdesk.com/software/estreat](https://crozdesk.com/software/estreat)
+- SaaSHub: [saashub.com/estreat](https://www.saashub.com/estreat)
+- PyPI: [pypi.org/project/estreat-ndpa-mcp](https://pypi.org/project/estreat-ndpa-mcp/)
+
 ## Security and Regulatory Notice
 
 - **Zero external dependencies:** Python 3.10+ standard library only; no outbound network calls; no secrets required.

@@ -77,10 +77,12 @@ See [`llms-install.md`](./llms-install.md) for client JSON snippets and hardened
 - Glama Server: [glama.ai/mcp/servers/NijTeck/estreat-ndpa-mcp](https://glama.ai/mcp/servers/NijTeck/estreat-ndpa-mcp)
 - PyPI: [pypi.org/project/estreat-ndpa-mcp](https://pypi.org/project/estreat-ndpa-mcp/)
 
-## Security and Regulatory Notice
+## Security, Privacy, Support, and Regulatory Notice
 
 - **Zero external dependencies:** Python 3.10+ standard library only; no outbound network calls; no secrets required.
 - **Read-only tools:** All tools declare `readOnlyHint: true`, `destructiveHint: false`, `idempotentHint: true`, and `openWorldHint: false`.
+- **Privacy Policy:** [https://estreat.ng/legal/privacy/](https://estreat.ng/legal/privacy/) (zero personal data collected or stored by this server).
+- **Support Contact:** [https://estreat.ng/contact/](https://estreat.ng/contact/) | Email: `hello@estreat.ng` | Phone: `+1 (469) 546-5585`.
 - **Regulatory boundary:** Estreat Solutions Limited is a software company in Lagos, Nigeria, not a licensed Data Protection Compliance Organisation (DPCO) or law firm. Confirm filing eligibility and statutory notices with a licensed DPCO.
 
 ## License

@@ -1,6 +1,11 @@
 # Estreat NDPA 2023 and GAID 2025 Reference MCP Server
 
+[![Glama MCP Server](https://glama.ai/mcp/servers/NijTeck/estreat-ndpa-mcp/badges/score.svg)](https://glama.ai/mcp/servers/NijTeck/estreat-ndpa-mcp)
+[![Glama Remote Connector](https://glama.ai/mcp/connectors/ng.estreat/ndpa-reference/badges/score.svg)](https://glama.ai/mcp/connectors/ng.estreat/ndpa-reference)
+
 A zero-dependency, read-only **Model Context Protocol (MCP)** server built by **[Estreat Solutions Limited](https://estreat.ng/)** (Lagos, Nigeria) that equips AI assistants (Claude, Cursor, VS Code Copilot, Windsurf, Cline, and ChatGPT MCP clients) with structured statutory references for the **Nigeria Data Protection Act (NDPA) 2023** and the **NDPC General Application and Implementation Directive (GAID) 2025**.
+
+Listed in the **[Official MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers?search=estreat)** (`ng.estreat/ndpa-reference`), **[Anthropic Claude Connectors Directory](https://claude.ai/directory/connectors/estreat-ndpa-reference)**, **[Glama](https://glama.ai/mcp/connectors/ng.estreat/ndpa-reference)**, and **[PyPI](https://pypi.org/project/estreat-ndpa-mcp/)**.
 
 ## MCP Tools
 
@@ -23,8 +28,14 @@ https://mcp.estreat.ng/mcp
 ## Quick Start (Local stdio)
 
 ```bash
-pip install git+https://github.com/NijTeck/estreat-ndpa-mcp.git
+pip install estreat-ndpa-mcp
 estreat-ndpa-mcp --demo
+```
+
+Or run directly with `uvx`:
+
+```bash
+uvx estreat-ndpa-mcp --demo
 ```
 
 Run in `stdio` mode (default for Claude Desktop, Cursor, VS Code, Cline):
@@ -61,6 +72,9 @@ See [`llms-install.md`](./llms-install.md) for client JSON snippets and hardened
 - Crunchbase: [crunchbase.com/organization/estreat](https://www.crunchbase.com/organization/estreat)
 - Crozdesk: [crozdesk.com/software/estreat](https://crozdesk.com/software/estreat)
 - SaaSHub: [saashub.com/estreat](https://www.saashub.com/estreat)
+- Claude Connectors Directory: [claude.ai/directory/connectors/estreat-ndpa-reference](https://claude.ai/directory/connectors/estreat-ndpa-reference)
+- Glama Connector: [glama.ai/mcp/connectors/ng.estreat/ndpa-reference](https://glama.ai/mcp/connectors/ng.estreat/ndpa-reference)
+- Glama Server: [glama.ai/mcp/servers/NijTeck/estreat-ndpa-mcp](https://glama.ai/mcp/servers/NijTeck/estreat-ndpa-mcp)
 - PyPI: [pypi.org/project/estreat-ndpa-mcp](https://pypi.org/project/estreat-ndpa-mcp/)
 
 ## Security and Regulatory Notice

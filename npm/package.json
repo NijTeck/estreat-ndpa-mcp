@@ -1,0 +1,43 @@
+{
+  "name": "estreat-ndpa-mcp",
+  "version": "1.0.0",
+  "description": "Zero-dependency stdio MCP launcher for Estreat's read-only Nigeria NDPA 2023 and GAID 2025 reference server (https://mcp.estreat.ng/mcp).",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "estreat-ndpa-mcp": "./bin/estreat-ndpa-mcp.mjs"
+  },
+  "files": [
+    "bin/",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "mcp",
+    "ndpa",
+    "ndpc",
+    "gaid-2025",
+    "nigeria",
+    "data-protection",
+    "privacy",
+    "compliance",
+    "grc",
+    "dpco"
+  ],
+  "author": "Estreat Solutions Limited <hello@estreat.ng> (https://estreat.ng)",
+  "homepage": "https://estreat.ng",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/NijTeck/estreat-ndpa-mcp.git",
+    "directory": "npm"
+  },
+  "bugs": {
+    "url": "https://github.com/NijTeck/estreat-ndpa-mcp/issues"
+  },
+  "scripts": {
+    "test": "node --test test/proxy.test.mjs"
+  }
+}
